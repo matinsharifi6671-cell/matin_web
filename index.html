@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MATIN WEB | سایت شخصی متین</title>
+
+<style>
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Tahoma, sans-serif;
+}
+
+body {
+background: #050805;
+color: white;
+transition: 0.4s;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 22px 8%;
+background: #080e09;
+border-bottom: 1px solid #39ff14;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+.logo {
+color: #39ff14;
+font-size: 25px;
+font-weight: bold;
+text-shadow: 0 0 15px #39ff14;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+font-size: 14px;
+}
+
+nav a:hover {
+color: #39ff14;
+}
+
+.hero {
+min-height: 85vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 30px;
+background:
+radial-gradient(circle, #12351b 0%, #050805 65%);
+}
+
+.hero h1 {
+font-size: 55px;
+color: #39ff14;
+text-shadow: 0 0 25px #39ff14;
+margin-bottom: 20px;
+}
+
+.hero p {
+font-size: 19px;
+color: #ccc;
+line-height: 2;
+}
+
+.btn {
+display: inline-block;
+margin-top: 30px;
+padding: 15px 35px;
+background: #39ff14;
+color: black;
+border-radius: 10px;
+text-decoration: none;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.btn:hover {
+transform: scale(1.08);
+box-shadow: 0 0 30px #39ff14;
+}
+
+section {
+padding: 80px 8%;
+text-align: center;
+}
+
+.title {
+font-size: 32px;
+color: #39ff14;
+margin-bottom: 35px;
+}
+
+.about {
+background: #080e09;
+}
+
+.about p {
+line-height: 2.5;
+color: #ccc;
+max-width: 700px;
+margin: auto;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+gap: 25px;
+}
+
+.card {
+background: #101a12;
+padding: 35px 20px;
+border: 1px solid #24552b;
+border-radius: 15px;
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-10px);
+border-color: #39ff14;
+box-shadow: 0 0 20px #39ff1444;
+}
+
+.card h3 {
+color: #39ff14;
+margin-bottom: 15px;
+}
+
+.card p {
+color: #bbb;
+line-height: 2;
+}
+
+.clock {
+color: #39ff14;
+font-size: 25px;
+margin-top: 25px;
+direction: ltr;
+}
+
+footer {
+background: #080e09;
+padding: 30px;
+text-align: center;
+color: #39ff14;
+border-top: 1px solid #39ff14;
+}
+
+#top {
+position: fixed;
+bottom: 20px;
+left: 20px;
+background: #39ff14;
+color: black;
+border: none;
+padding: 15px;
+border-radius: 50%;
+cursor: pointer;
+display: none;
+font-size: 20px;
+}
+
+.light {
+background: #eaffea;
+color: #102010;
+}
+
+.light header,
+.light .about,
+.light footer {
+background: #d4f5d4;
+}
+
+.light nav a {
+color: #102010;
+}
+
+.light .hero {
+background: radial-gradient(circle,#c6ffc6,#eaffea);
+}
+
+.light .hero p,
+.light .about p {
+color: #234523;
+}
+
+.light .card {
+background: #d8f5d8;
+}
+
+.light .card p {
+color: #234523;
+}
+
+.light .card h3 {
+color: #087c08;
+}
+
+.light .hero h1 {
+color: #087c08;
+}
+
+@media(max-width:600px) {
+
+header {
+flex-direction: column;
+gap: 20px;
+}
+
+nav a {
+margin: 5px;
+font-size: 12px;
+}
+
+.hero h1 {
+font-size: 35px;
+}
+
+.hero p {
+font-size: 15px;
+}
+
+.title {
+font-size: 25px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">⚡ MATIN WEB</div>
+
+<nav>
+<a href="#home">خانه</a>
+<a href="#about">درباره من</a>
+<a href="#skills">مهارت‌ها</a>
+<a href="#works">نمونه‌کارها</a>
+</nav>
+
+</header>
+
+<div class="hero" id="home">
+
+<h1>MATIN WEB</h1>
+
+<p>
+به دنیای برنامه‌نویسی من خوش آمدید!
+<br>
+اینجا ایده‌ها به واقعیت تبدیل می‌شوند.
+</p>
+
+<a href="#about" class="btn">شروع کنیم 🚀</a>
+
+<div class="clock" id="clock"></div>
+
+</div>
+
+<section class="about" id="about">
+
+<h2 class="title">درباره من 👨‍💻</h2>
+
+<p>
+سلام! من متین هستم.
+<br>
+به دنیای تکنولوژی و برنامه‌نویسی علاقه دارم.
+<br>
+هدف من یادگیری مهارت‌های جدید و ساخت پروژه‌های جذاب است.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">مهارت‌های من 💻</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HTML</h3>
+<p>ساختار و اسکلت سایت‌های اینترنتی</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>طراحی و زیباسازی صفحات وب</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>ساخت امکانات تعاملی و جذاب</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>یادگیری دنیای برنامه‌نویسی</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="works">
+
+<h2 class="title">نمونه‌کارهای من 🚀</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>پروژه اول</h3>
+<p>اولین وب‌سایت شخصی من</p>
+</div>
+
+<div class="card">
+<h3>پروژه دوم</h3>
+<p>پروژه‌های برنامه‌نویسی من</p>
+</div>
+
+<div class="card">
+<h3>پروژه سوم</h3>
+<p>ایده‌های جدید و خلاقانه</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">تنظیمات سایت 🎨</h2>
+
+<button class="btn" onclick="changeTheme()">
+تغییر حالت شب و روز
+</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 MATIN WEB</p>
+<p>ساخته شده با ❤️ توسط متین</p>
+
+</footer>
+
+<button id="top" onclick="goTop()">↑</button>
+
+<script>
+
+function updateClock() {
+let now = new Date();
+document.getElementById("clock").innerText =
+now.toLocaleTimeString("fa-IR");
+}
+
+setInterval(updateClock,1000);
+updateClock();
+
+function changeTheme() {
+document.body.classList.toggle("light");
+}
+
+window.onscroll = function() {
+let button = document.getElementById("top");
+
+if (window.scrollY > 300) {
+button.style.display = "block";
+} else {
+button.style.display = "none";
+}
+};
+
+function goTop() {
+window.scrollTo({
+top: 0,
+behavior: "smooth"
+});
+}
+
+</script>
+
+</body>
+</html>
